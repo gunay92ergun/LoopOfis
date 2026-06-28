@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "737900561521",
+    "project_id": "loopofis",
+    "storage_bucket": "loopofis.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737900561521:android:0d681452ff5f492f4487d0",
+        "android_client_info": {
+          "package_name": "com.loopofis.loopofis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8iT_5OrHWfX5gbdMFJdwRd1UJ7qyjEy0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
